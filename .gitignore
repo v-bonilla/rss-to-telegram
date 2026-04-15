@@ -1,0 +1,43 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Build / dist
+dist/
+build/
+*.egg-info/
+*.spec
+
+# Caches
+**/__pycache__/
+__pycache__/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# uv / venv
+.uv/
+.venv/
+
+# Logs / local state
+log/
+*.log
+
+# Editors
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python bytecode
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.py[cod]
+*$py.class
+
+# OS
+.DS_Store
+Thumbs.db
